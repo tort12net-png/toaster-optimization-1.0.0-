@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "toasteropt",
+  "version": "${version}",
+  "name": "Toaster Optimization",
+  "description": "Lightweight zero-Fabric-API FPS booster for low-end PCs: async Entity/BlockEntity occlusion culling, smart distance limits, sign text & shadow culling, rain/particle caps, Fast Math, and Dynamic Background FPS. Works standalone or with Sodium!",
+  "authors": [
+    "ToasterOpt"
+  ],
+  "license": "MIT",
+  "icon": "assets/toasteropt/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.toasteropt.ToasterOptMod"
+    ]
+  },
+  "mixins": [
+    "toasteropt.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "1.20.1",
+    "java": ">=17"
+  },
+  "suggests": {
+    "sodium": ">=0.5.0",
+    "lithium": "*",
+    "ferritecore": "*",
+    "memoryleakfix": "*"
+  }
+}

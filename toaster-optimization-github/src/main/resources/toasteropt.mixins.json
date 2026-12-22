@@ -1,0 +1,27 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.toasteropt.mixin",
+  "plugin": "com.toasteropt.mixin.ToasterMixinPlugin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "ArmorGlintCullingMixin",
+    "BillboardParticleCullingMixin",
+    "BlockEntityRenderDispatcherMixin",
+    "ClientEntityTickThrottleMixin",
+    "DebugHudMixin",
+    "DynamicFpsMixin",
+    "EntityRenderDispatcherMixin",
+    "EntityRendererLabelMixin",
+    "EntityShadowCullingMixin",
+    "FastMathMixin",
+    "MinecraftClientTickMixin",
+    "ParticleManagerFrameMixin",
+    "SignTextCullingMixin",
+    "SodiumOptionsGuiMixin",
+    "WeatherParticleCullingMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

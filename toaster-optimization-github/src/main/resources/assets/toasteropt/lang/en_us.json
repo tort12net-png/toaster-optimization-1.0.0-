@@ -1,0 +1,68 @@
+{
+  "toasteropt.page.title": "Toaster",
+  "toasteropt.unit.blocks": "%s blocks",
+  "toasteropt.unit.fps": "%s FPS",
+
+  "toasteropt.option.entity_culling": "Entity Culling",
+  "toasteropt.option.entity_culling.tooltip": "Hides mobs and entities that are completely blocked behind solid walls using async raycasting.",
+
+  "toasteropt.option.block_entity_culling": "Block Entity Culling",
+  "toasteropt.option.block_entity_culling.tooltip": "Hides chests, signs, banners, and other block entities located behind solid walls.",
+
+  "toasteropt.option.entity_tick_throttle": "Occluded Entity Tick Throttle",
+  "toasteropt.option.entity_tick_throttle.tooltip": "Halves client-side animation/interpolation ticks for entities hidden behind walls more than 16 blocks away.",
+
+  "toasteropt.option.particle_culling": "Particle Culling",
+  "toasteropt.option.particle_culling.tooltip": "Skips rendering distant particles and particles in hidden chunk sections (when Sodium is installed).",
+
+  "toasteropt.option.nametag_culling": "Nametag Culling",
+  "toasteropt.option.nametag_culling.tooltip": "Hides entity nametags when the entity itself is occluded behind walls.",
+
+  "toasteropt.option.tracing_distance": "Tracing Distance",
+  "toasteropt.option.tracing_distance.tooltip": "Maximum distance (in blocks) for occlusion raycasting. Beyond this range, entities and block entities are culled.",
+
+  "toasteropt.option.smart_distances": "Smart Distance Limits",
+  "toasteropt.option.smart_distances.tooltip": "Limits render distance for heavy decorative objects (dropped items, item frames, signs, armor stands) even when in direct line of sight.",
+
+  "toasteropt.option.item_frame_distance": "Item & Frame Distance",
+  "toasteropt.option.item_frame_distance.tooltip": "Maximum render distance for dropped items and item frames when Smart Distance Limits is enabled.",
+
+  "toasteropt.option.sign_distance": "Sign Distance",
+  "toasteropt.option.sign_distance.tooltip": "Maximum render distance for signs when Smart Distance Limits is enabled.",
+
+  "toasteropt.option.sign_text_distance": "Sign Text Distance",
+  "toasteropt.option.sign_text_distance.tooltip": "Hides only the expensive text on signs beyond this distance while keeping the wooden sign visible.",
+
+  "toasteropt.option.shadow_culling": "Smart Shadow Culling",
+  "toasteropt.option.shadow_culling.tooltip": "Disables shadows under dropped items & XP orbs and limits entity shadow rendering distance.",
+
+  "toasteropt.option.shadow_distance": "Shadow Distance",
+  "toasteropt.option.shadow_distance.tooltip": "Maximum distance (in blocks) at which entity shadows are rendered.",
+
+  "toasteropt.option.weather_opt": "Optimize Rain Particles",
+  "toasteropt.option.weather_opt.tooltip": "Skips distant rain splash particles (> 8 blocks) to keep FPS smooth during storms without losing rain sound.",
+
+  "toasteropt.option.disable_armor_glint": "Disable Armor Glint",
+  "toasteropt.option.disable_armor_glint.tooltip": "Disables the expensive enchantment glint shader on worn armor (boosts FPS around armored players & mobs; keeps inventory glint intact).",
+
+  "toasteropt.option.particle_limit": "Particle Frame Budget",
+  "toasteropt.option.particle_limit.tooltip": "Caps the maximum number of particles rendered per frame to prevent lag spikes during explosions and farms.",
+
+  "toasteropt.option.max_particles": "Max Particles / Frame",
+  "toasteropt.option.max_particles.tooltip": "Maximum number of billboard particles rendered in a single frame when Particle Frame Budget is enabled.",
+
+  "toasteropt.option.fast_math": "Fast Math (Sine LUT)",
+  "toasteropt.option.fast_math.tooltip": "Uses a compact 4096-entry L1-cache sine/cosine table. Automatically defers to Lithium if Lithium is installed.",
+
+  "toasteropt.option.auto_gc": "Auto Cleanup on World Exit",
+  "toasteropt.option.auto_gc.tooltip": "Clears internal caches and hints JVM garbage collection when leaving a world or server.",
+
+  "toasteropt.option.dynamic_fps": "Dynamic Background FPS",
+  "toasteropt.option.dynamic_fps.tooltip": "Automatically lowers FPS when the Minecraft window is unfocused or minimized to save GPU and CPU power.",
+
+  "toasteropt.option.unfocused_fps": "Unfocused FPS Limit",
+  "toasteropt.option.unfocused_fps.tooltip": "Target FPS limit while the game window is in the background.",
+
+  "toasteropt.option.show_debug": "Show F3 Culling Stats",
+  "toasteropt.option.show_debug.tooltip": "Displays the [ToasterOpt] culled entities/block-entities/particles counter in the F3 debug overlay."
+}

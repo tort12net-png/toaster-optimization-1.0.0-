@@ -1,0 +1,68 @@
+{
+  "toasteropt.page.title": "Toaster",
+  "toasteropt.unit.blocks": "%s блоков",
+  "toasteropt.unit.fps": "%s FPS",
+
+  "toasteropt.option.entity_culling": "Отсечение сущностей",
+  "toasteropt.option.entity_culling.tooltip": "Скрывает мобов и сущностей, полностью находящихся за сплошными стенами, с помощью асинхронного рейкастинга.",
+
+  "toasteropt.option.block_entity_culling": "Отсечение блок-сущностей",
+  "toasteropt.option.block_entity_culling.tooltip": "Скрывает сундуки, таблички, баннеры и другие блок-сущности за сплошными стенами.",
+
+  "toasteropt.option.entity_tick_throttle": "Замедление тиков за стенами",
+  "toasteropt.option.entity_tick_throttle.tooltip": "Сокращает вдвое клиентские тики анимации и интерполяции у сущностей за стенами дальше 16 блоков.",
+
+  "toasteropt.option.particle_culling": "Отсечение частиц",
+  "toasteropt.option.particle_culling.tooltip": "Пропускает отрисовку дальних частиц и частиц в невидимых секциях чанков (при наличии Sodium).",
+
+  "toasteropt.option.nametag_culling": "Отсечение имён",
+  "toasteropt.option.nametag_culling.tooltip": "Скрывает неймтеги сущностей, если сама сущность скрыта за стеной.",
+
+  "toasteropt.option.tracing_distance": "Дальность трассировки",
+  "toasteropt.option.tracing_distance.tooltip": "Максимальная дистанция (в блоках) для проверки видимости. Дальше этой границы сущности и блок-сущности скрываются.",
+
+  "toasteropt.option.smart_distances": "Умные лимиты дальности",
+  "toasteropt.option.smart_distances.tooltip": "Ограничивает дальность прорисовки тяжёлых объектов (выпавших предметов, рамок, табличек, стоек для брони) даже в прямой видимости.",
+
+  "toasteropt.option.item_frame_distance": "Дальность предметов и рамок",
+  "toasteropt.option.item_frame_distance.tooltip": "Максимальная дальность прорисовки выпавших предметов и рамок при включённых умных лимитах.",
+
+  "toasteropt.option.sign_distance": "Дальность табличек",
+  "toasteropt.option.sign_distance.tooltip": "Максимальная дальность прорисовки табличек при включённых умных лимитах.",
+
+  "toasteropt.option.sign_text_distance": "Дальность текста табличек",
+  "toasteropt.option.sign_text_distance.tooltip": "Отключает отрисовку тяжёлого текста на табличках дальше этой дистанции, оставляя саму табличку видимой.",
+
+  "toasteropt.option.shadow_culling": "Умные тени сущностей",
+  "toasteropt.option.shadow_culling.tooltip": "Отключает тени у выпавших предметов и сфер опыта и ограничивает дальность теней у мобов.",
+
+  "toasteropt.option.shadow_distance": "Дальность теней",
+  "toasteropt.option.shadow_distance.tooltip": "Максимальная дистанция (в блоках), на которой рисуются тени под сущностями.",
+
+  "toasteropt.option.weather_opt": "Оптимизация частиц дождя",
+  "toasteropt.option.weather_opt.tooltip": "Отсекает дальние частицы брызг дождя (> 8 блоков), убирая просадки FPS в непогоду и сохраняя звук дождя.",
+
+  "toasteropt.option.disable_armor_glint": "Убрать блик брони",
+  "toasteropt.option.disable_armor_glint.tooltip": "Отключает тяжёлый шейдер перелива зачарования на надетой броне (ускоряет FPS рядом с игроками и мобами; в инвентаре блик остаётся).",
+
+  "toasteropt.option.particle_limit": "Лимит частиц в кадре",
+  "toasteropt.option.particle_limit.tooltip": "Ограничивает максимальное число частиц за кадр, чтобы убрать просадки FPS при взрывах и на фермах.",
+
+  "toasteropt.option.max_particles": "Макс. частиц / кадр",
+  "toasteropt.option.max_particles.tooltip": "Максимальное количество частиц, отрисовываемых за один кадр при включённом лимите.",
+
+  "toasteropt.option.fast_math": "Быстрая математика (LUT)",
+  "toasteropt.option.fast_math.tooltip": "Компактная таблица sin/cos (4096 значений) в L1-кэше процессора. Автоматически уступает место Lithium, если он установлен.",
+
+  "toasteropt.option.auto_gc": "Очистка памяти при выходе",
+  "toasteropt.option.auto_gc.tooltip": "Очищает внутренние кэши и запускает сборку мусора JVM при выходе из мира или сервера.",
+
+  "toasteropt.option.dynamic_fps": "Динамический FPS в фоне",
+  "toasteropt.option.dynamic_fps.tooltip": "Автоматически снижает FPS, когда окно Minecraft свёрнуто или не в фокусе, чтобы не нагружать видеокарту и процессор.",
+
+  "toasteropt.option.unfocused_fps": "Лимит FPS в фоне",
+  "toasteropt.option.unfocused_fps.tooltip": "Целевой лимит кадров в секунду, пока окно игры находится в фоне.",
+
+  "toasteropt.option.show_debug": "Статистика в F3",
+  "toasteropt.option.show_debug.tooltip": "Показывает строку [ToasterOpt] с количеством отсечённых сущностей, блок-сущностей и частиц в меню F3."
+}
